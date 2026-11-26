@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09090d">
+  <meta name="description" content="VibeTok — vídeos curtos, criatividade e boas vibrações.">
+  <title>VibeTok — sua vibe, seu momento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="side-rail" aria-label="Navegação">
+      <a class="brand" href="#inicio" aria-label="VibeTok início"><span class="brand-mark">v</span><span>vibe<span class="brand-light">tok</span></span></a>
+      <button class="rail-link active" data-page="home"><span class="rail-icon">⌂</span><span>Início</span></button>
+      <button class="rail-link" data-page="upload"><span class="rail-icon create-icon">＋</span><span>Gravar</span></button>
+      <button class="rail-link" data-page="inbox"><span class="rail-icon">▣</span><span>Caixa de entrada</span><i class="unread-dot"></i></button>
+      <button class="rail-link" data-page="profile"><span class="rail-icon">◉</span><span>Perfil</span></button>
+      <div class="rail-bottom"><span class="tiny-avatar">L</span><span>Um espaço seguro para criar.</span></div>
+    </aside>
+
+    <main class="main-area" id="inicio">
+      <header class="topbar">
+        <a class="mobile-brand" href="#inicio"><span class="brand-mark">v</span>VibeTok</a>
+        <div class="feed-tabs" aria-label="Tipo de feed"><button class="feed-tab" data-feed="seguindo">Seguindo</button><span class="tab-divider"></span><button class="feed-tab selected" data-feed="para-voce">Para você</button></div>
+        <div class="top-actions">
+          <button class="icon-button search-open" aria-label="Pesquisar">⌕</button>
+          <button class="icon-button notification-open" aria-label="Notificações">♧<i class="notification-dot"></i></button>
+          <button class="login-trigger">Entrar</button>
+        </div>
+      </header>
+
+      <section class="feed" id="feed" aria-label="Vídeos para você">
+        <article class="video-card" data-creator="marina" data-caption="Pequenos momentos, grandes respiros 🌿✨ #natureza #pausa" data-location="Serra da Mantiqueira">
+          <div class="video-scene scene-one" role="img" aria-label="Paisagem verde de montanha ao pôr do sol"></div>
+          <div class="scene-grain"></div>
+          <div class="video-top-label"><span class="live-dot"></span> VIBES DE HOJE</div>
+          <button class="sound-toggle" aria-label="Ativar som">♪ <span>Som</span></button>
+          <div class="video-copy"><div class="creator-line"><span class="verified-name">@marina.luz <span class="verified">✓</span></span><button class="follow-button">Seguir</button></div><p>Pequenos momentos, grandes respiros 🌿✨ <b>#natureza #pausa</b></p><div class="sound-credit">♫ <span>som original · marina.luz</span></div></div>
+          <div class="video-actions"><button class="creator-avatar avatar-mari" aria-label="Perfil de Marina">m<span class="avatar-plus">+</span></button><button class="action-button like-button" aria-label="Curtir"><span class="action-icon">♥</span><span class="action-count">24,8 mil</span></button><button class="action-button comment-open" aria-label="Comentários"><span class="action-icon">▤</span><span class="action-count">846</span></button><button class="action-button share-button" aria-label="Compartilhar"><span class="action-icon share-symbol">↗</span><span class="action-count">Compart.</span></button><button class="action-button favorite-button" aria-label="Salvar nos favoritos"><span class="action-icon">★</span><span class="action-count">Salvar</span></button><span class="record-disc disc-one">♫</span></div>
+          <button class="video-play" aria-label="Reproduzir vídeo">▶</button>
+        </article>
+        <article class="video-card" data-creator="caio" data-caption="POV: você saiu só pra tomar um café ☕️ #cidade #vlog" data-location="São Paulo, SP">
+          <div class="video-scene scene-two" role="img" aria-label="Rua urbana iluminada ao entardecer"></div><div class="scene-grain"></div>
+          <div class="video-top-label"><span class="live-dot"></span> PARA VOCÊ</div><button class="sound-toggle" aria-label="Ativar som">♪ <span>Som</span></button>
+          <div class="video-copy"><div class="creator-line"><span class="verified-name">@caio.nasruas <span class="verified">✓</span></span><button class="follow-button">Seguir</button></div><p>POV: você saiu só pra tomar um café ☕️ <b>#cidade #vlog</b></p><div class="sound-credit">♫ <span>Sunday morning · faixas licenciadas</span></div></div>
+          <div class="video-actions"><button class="creator-avatar avatar-caio" aria-label="Perfil de Caio">c<span class="avatar-plus">+</span></button><button class="action-button like-button" aria-label="Curtir"><span class="action-icon">♥</span><span class="action-count">8.392</span></button><button class="action-button comment-open" aria-label="Comentários"><span class="action-icon">▤</span><span class="action-count">219</span></button><button class="action-button share-button" aria-label="Compartilhar"><span class="action-icon share-symbol">↗</span><span class="action-count">Compart.</span></button><button class="action-button favorite-button" aria-label="Salvar nos favoritos"><span class="action-icon">★</span><span class="action-count">Salvar</span></button><span class="record-disc disc-two">♫</span></div><button class="video-play" aria-label="Reproduzir vídeo">▶</button>
+        </article>
+        <article class="video-card" data-creator="bia" data-caption="Uma receita simples pra deixar o dia mais doce 🍓 #receita #feitoemcasa" data-location="Em casa">
+          <div class="video-scene scene-three" role="img" aria-label="Morangos frescos em uma cozinha iluminada"></div><div class="scene-grain"></div>
+          <div class="video-top-label"><span class="live-dot"></span> PARA VOCÊ</div><button class="sound-toggle" aria-label="Ativar som">♪ <span>Som</span></button>
+          <div class="video-copy"><div class="creator-line"><span class="verified-name">@bia.coisasboas <span class="verified">✓</span></span><button class="follow-button">Seguir</button></div><p>Uma receita simples pra deixar o dia mais doce 🍓 <b>#receita #feitoemcasa</b></p><div class="sound-credit">♫ <span>Sweet little things · biblioteca VibeTok</span></div></div>
+          <div class="video-actions"><button class="creator-avatar avatar-bia" aria-label="Perfil de Bia">b<span class="avatar-plus">+</span></button><button class="action-button like-button" aria-label="Curtir"><span class="action-icon">♥</span><span class="action-count">12,1 mil</span></button><button class="action-button comment-open" aria-label="Comentários"><span class="action-icon">▤</span><span class="action-count">504</span></button><button class="action-button share-button" aria-label="Compartilhar"><span class="action-icon share-symbol">↗</span><span class="action-count">Compart.</span></button><button class="action-button favorite-button" aria-label="Salvar nos favoritos"><span class="action-icon">★</span><span class="action-count">Salvar</span></button><span class="record-disc disc-three">♫</span></div><button class="video-play" aria-label="Reproduzir vídeo">▶</button>
+        </article>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navegação principal">
+      <button class="bottom-item active" data-page="home"><span class="bottom-icon">⌂</span><span>Início</span></button>
+      <button class="bottom-item" data-page="upload"><span class="bottom-icon create-bottom">＋</span><span>Gravar</span></button>
+      <button class="bottom-item" data-page="inbox"><span class="bottom-icon">▣<i class="bottom-badge"></i></span><span>Caixa de entrada</span></button>
+      <button class="bottom-item" data-page="profile"><span class="bottom-icon">◉</span><span>Perfil</span></button>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="overlay" id="search-modal" aria-hidden="true"><section class="sheet search-sheet"><button class="close-button" data-close aria-label="Fechar">×</button><p class="eyebrow">EXPLORE A VIBETOK</p><h2>O que você procura?</h2><label class="search-field"><span>⌕</span><input id="search-input" type="search" placeholder="Vídeos, pessoas, hashtags..." autocomplete="off"><button id="clear-search" aria-label="Limpar pesquisa">×</button></label><div class="search-results" id="search-results"><p class="section-label">EM ALTA AGORA</p><button class="trend-chip"># natureza</button><button class="trend-chip"># receitasfáceis</button><button class="trend-chip"># meuestilo</button><button class="trend-chip"># para você</button><p class="privacy-note">Pesquise criadores e vídeos públicos da comunidade.</p></div></section></div>
+
+  <div class="overlay" id="comments-modal" aria-hidden="true"><section class="sheet comments-sheet"><button class="close-button" data-close aria-label="Fechar">×</button><p class="eyebrow">COMUNIDADE</p><h2>Comentários <span class="muted">846</span></h2><div class="comment-list"><div class="comment"><span class="comment-avatar ca-one">a</span><div><b>@ana.p</b><p>Que lugar lindo! Já quero conhecer 🌿</p><small>há 12 min · <button class="comment-like">Curtir</button></small></div><span class="comment-heart">♡</span></div><div class="comment"><span class="comment-avatar ca-two">r</span><div><b>@rafael.m</b><p>Precisava desse respiro no meu feed hoje ✨</p><small>há 28 min · <button class="comment-like">Curtir</button></small></div><span class="comment-heart">♡</span></div><div class="comment"><span class="comment-avatar ca-three">j</span><div><b>@ju_santos</b><p>A luz ficou perfeita!</p><small>há 1 h · <button class="comment-like">Curtir</button></small></div><span class="comment-heart">♡</span></div></div><form class="comment-form"><span class="tiny-avatar">L</span><input placeholder="Adicione um comentário..." maxlength="180" aria-label="Escreva um comentário"><button type="submit">Publicar</button></form><p class="privacy-note">Seja gentil. Comentários podem ser denunciados ou bloqueados.</p></section></div>
+
+  <div class="overlay" id="upload-modal" aria-hidden="true"><section class="sheet upload-sheet"><button class="close-button" data-close aria-label="Fechar">×</button><p class="eyebrow">CRIE DO SEU JEITO</p><h2>Seu próximo vídeo começa aqui.</h2><p class="sheet-intro">Grave um momento ou escolha um vídeo da sua galeria.</p><div class="upload-options"><button class="upload-option" id="camera-button"><span class="upload-option-icon camera-icon">◉</span><b>Gravar agora</b><small>Use a câmera do celular</small></button><button class="upload-option" id="gallery-button"><span class="upload-option-icon gallery-icon">▧</span><b>Escolher da galeria</b><small>Selecione um vídeo existente</small></button></div><input type="file" id="video-file" accept="video/*" hidden><div class="media-preview" id="media-preview"><video id="preview-video" playsinline controls></video><div class="editor-tools"><button data-tool="Texto">Tt <span>Texto</span></button><button data-tool="Emojis">☺ <span>Emojis</span></button><button data-tool="Filtros">◐ <span>Filtros</span></button><button data-tool="Efeitos">✧ <span>Efeitos</span></button><button data-tool="Músicas autorizadas">♫ <span>Músicas</span></button></div><button class="publish-button" id="publish-button">Continuar para publicar <span>→</span></button></div><p class="safe-note"><span>♧</span> Sua câmera só é ativada quando você permite. Você escolhe quem pode ver cada publicação.</p><video id="camera-preview" autoplay muted playsinline hidden></video><div class="camera-controls" id="camera-controls" hidden><button id="record-button">● Começar a gravar</button><button id="stop-camera">Fechar câmera</button></div></section></div>
+
+  <div class="overlay" id="auth-modal" aria-hidden="true"><section class="sheet auth-sheet"><button class="close-button" data-close aria-label="Fechar">×</button><span class="auth-mark">v</span><p class="eyebrow">BEM-VINDA(O) À SUA COMUNIDADE</p><h2>Entre na sua vibe.</h2><p class="sheet-intro">Crie sua conta para curtir, publicar e acompanhar seus criadores favoritos.</p><button class="auth-provider google-provider"><span class="google-g">G</span> Continuar com Google</button><button class="auth-provider facebook-provider"><span class="facebook-f">f</span> Continuar com Facebook</button><div class="or-divider"><span></span>ou<span></span></div><form class="email-form"><label for="email-input">Seu e-mail</label><input id="email-input" type="email" required placeholder="voce@email.com"><button class="publish-button" type="submit">Continuar com e-mail <span>→</span></button></form><p class="terms">Ao continuar, você concorda com nossos <a href="#termos">Termos de Serviço</a> e confirma que leu nossa <a href="#privacidade">Política de Privacidade</a>.</p></section></div>
+
+  <div class="overlay" id="inbox-modal" aria-hidden="true"><section class="sheet inbox-sheet"><button class="close-button" data-close aria-label="Fechar">×</button><p class="eyebrow">TUDO EM UM SÓ LUGAR</p><h2>Caixa de entrada</h2><div class="inbox-tabs"><button class="inbox-tab active">Notificações</button><button class="inbox-tab">Mensagens <i class="new-pill">2</i></button></div><div class="inbox-item"><span class="inbox-avatar avatar-mari">m</span><div><b>marina.luz</b> curtiu seu vídeo <small>há 8 min</small></div><span class="inbox-thumb scene-one"></span></div><div class="inbox-item"><span class="inbox-avatar follow-notice">✦</span><div><b>caio.nasruas</b> começou a seguir você <small>há 32 min</small></div><button class="mini-follow">Seguir</button></div><div class="inbox-item"><span class="inbox-avatar comment-notice">♡</span><div><b>bia.coisasboas</b> comentou: “Amei essa energia!” <small>há 1 h</small></div><span class="inbox-thumb scene-three"></span></div><div class="inbox-item"><span class="inbox-avatar system-notice">v</span><div><b>Seu espaço, suas regras.</b> Revise suas opções de privacidade. <small>ontem</small></div></div><p class="privacy-note">Mensagens de pessoas que você não segue podem ficar em solicitações.</p></section></div>
+
+  <div class="overlay" id="profile-modal" aria-hidden="true"><section class="sheet profile-sheet"><button class="close-button" data-close aria-label="Fechar">×</button><div class="profile-cover"></div><div class="profile-heading"><span class="profile-avatar">L</span><button class="edit-profile" id="edit-profile">Editar perfil</button></div><h2 id="profile-name">Luna Martins</h2><p class="profile-handle">@luna.martins</p><p class="profile-bio" id="profile-bio">Criando, descobrindo e compartilhando boas vibrações ☀️<br>São Paulo, BR</p><div class="profile-stats"><span><b>18</b> seguindo</span><span><b>2.4 mil</b> seguidores</span><span><b>12.8 mil</b> curtidas</span></div><div class="profile-private"><span>♧</span><div><b>Seu perfil, suas escolhas.</b><small>Controle quem pode ver seus vídeos e enviar mensagens nas configurações de privacidade.</small></div></div><p class="section-label">SEUS VÍDEOS</p><div class="profile-grid"><div class="profile-tile scene-one">▶<small>2.1 mil</small></div><div class="profile-tile scene-two">▶<small>846</small></div><div class="profile-tile scene-three">▶<small>390</small></div></div></section></div>
+
+  <div class="overlay" id="edit-modal" aria-hidden="true"><section class="sheet edit-sheet"><button class="close-button" data-close aria-label="Fechar">×</button><p class="eyebrow">SEU PERFIL</p><h2>Edite suas informações</h2><form id="profile-form"><label>Nome<input name="name" value="Luna Martins" maxlength="32" required></label><label>Descrição<textarea name="bio" rows="3" maxlength="100">Criando, descobrindo e compartilhando boas vibrações ☀️</textarea></label><button class="publish-button" type="submit">Salvar alterações <span>→</span></button></form></section></div>
+
+  <div class="overlay" id="share-modal" aria-hidden="true"><section class="sheet share-sheet"><button class="close-button" data-close aria-label="Fechar">×</button><p class="eyebrow">ESPALHE A VIBE</p><h2>Compartilhar vídeo</h2><div class="share-options"><button data-share="Copiar link"><span>↗</span>Copiar link</button><button data-share="Mensagens"><span>✉</span>Mensagens</button><button data-share="Mais opções"><span>•••</span>Mais opções</button></div></section></div>
+
+  <script src="game.js"></script>
+</body>
+</html>
